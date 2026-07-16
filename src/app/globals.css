@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-canvas: 240 15% 5%;
+    --color-foreground: 0 0% 98%;
+    --color-muted: 240 5% 64%;
+    --color-accent: 185 100% 50%;
+  }
+
+  * {
+    border-color: hsl(var(--color-foreground) / 0.12);
+  }
+
+  html {
+    min-width: 320px;
+    background: hsl(var(--color-canvas));
+  }
+
+  body {
+    min-height: 100dvh;
+    background: hsl(var(--color-canvas));
+    color: hsl(var(--color-foreground));
+    font-family: var(--font-sans), system-ui, sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+}
