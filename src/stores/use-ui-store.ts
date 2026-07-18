@@ -8,6 +8,6 @@ type UiState = {
 };
 
 export const useUiStore = create<UiState>((set) => ({
-  themePreference: 'system',
+  themePreference: 'dark',
   setThemePreference: (themePreference) => set({ themePreference }),
 }));

@@ -4,25 +4,37 @@
 
 @layer base {
   :root {
-    --color-canvas: 240 15% 5%;
-    --color-foreground: 0 0% 98%;
-    --color-muted: 240 5% 64%;
+    --color-background: 240 15% 5%;
+    --color-surface: 240 14% 8%;
+    --color-surface-alt: 240 12% 12%;
+    --color-text: 0 0% 98%;
+    --color-text-muted: 240 5% 64%;
+    --color-border: 240 10% 22%;
     --color-accent: 185 100% 50%;
+    --color-signal: 276 100% 68%;
+    --color-glow: 185 100% 62%;
+    --color-success: 145 70% 48%;
+    --color-warning: 40 96% 58%;
+    --color-error: 0 84% 62%;
+    --color-canvas: var(--color-background);
+    --color-foreground: var(--color-text);
+    --color-muted: var(--color-text-muted);
   }
 
   * {
-    border-color: hsl(var(--color-foreground) / 0.12);
+    border-color: hsl(var(--color-border));
   }
 
   html {
     min-width: 320px;
-    background: hsl(var(--color-canvas));
+    color-scheme: dark;
+    background: hsl(var(--color-background));
   }
 
   body {
     min-height: 100dvh;
-    background: hsl(var(--color-canvas));
-    color: hsl(var(--color-foreground));
+    background: hsl(var(--color-background));
+    color: hsl(var(--color-text));
     font-family: var(--font-sans), system-ui, sans-serif;
     text-rendering: optimizeLegibility;
   }
