@@ -7,6 +7,7 @@
     --color-background: 240 15% 5%;
     --color-surface: 240 14% 8%;
     --color-surface-alt: 240 12% 12%;
+    --color-panel: 240 13% 10%;
     --color-text: 0 0% 98%;
     --color-text-muted: 240 5% 64%;
     --color-border: 240 10% 22%;
@@ -16,6 +17,10 @@
     --color-success: 145 70% 48%;
     --color-warning: 40 96% 58%;
     --color-error: 0 84% 62%;
+    --color-pcb-copper: 28 84% 58%;
+    --color-pcb-green: 154 58% 38%;
+    --color-electric-blue: 204 100% 58%;
+    --color-terminal-green: 142 78% 54%;
     --color-canvas: var(--color-background);
     --color-foreground: var(--color-text);
     --color-muted: var(--color-text-muted);
