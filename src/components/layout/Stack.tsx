@@ -21,7 +21,7 @@ type StackProps = ComponentPropsWithoutRef<'div'> & {
   gap?: keyof typeof gapClassNames;
 };
 
-/** Arranges children along one axis with token-based spacing. */
+/** Arranges children along one axis with token-based spacing. Use it for simple repeated content flow. */
 export function Stack({
   className,
   direction = 'vertical',

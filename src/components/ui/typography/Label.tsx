@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 
 type LabelProps = ComponentPropsWithoutRef<'span'>;
 
-/** Renders compact uppercase metadata or a textual label. */
+/** Renders compact uppercase metadata or a textual label. Use it to identify a nearby control or value. */
 export function Label({ className, ...props }: LabelProps) {
   return (
     <span

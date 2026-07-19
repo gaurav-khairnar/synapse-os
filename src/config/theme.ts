@@ -1,9 +1,9 @@
-import { breakpointTokens } from '../constants/tokens/breakpoint.tokens';
-import { fontFamilyTokens } from '../constants/tokens/typography.tokens';
 import {
+  breakpointTokens,
+  fontFamilyTokens,
   legacyColorTokens,
   semanticColorTokens,
-} from '../constants/tokens/theme.tokens';
+} from '../constants/tokens';
 
 export const theme = {
   colors: { ...legacyColorTokens, ...semanticColorTokens },

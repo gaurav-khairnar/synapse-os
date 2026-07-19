@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 
 type SubHeadingProps = ComponentPropsWithoutRef<'h3'>;
 
-/** Renders a semantic tertiary heading for grouped content. */
+/** Renders a semantic tertiary heading for grouped content. Use it below a Heading in the document outline. */
 export function SubHeading({ className, ...props }: SubHeadingProps) {
   return (
     <h3

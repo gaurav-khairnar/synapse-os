@@ -12,7 +12,7 @@ type HeadingProps = ComponentPropsWithoutRef<'h2'> & {
   variant?: keyof typeof headingClassNames;
 };
 
-/** Renders a semantic secondary heading with a display type scale. */
+/** Renders a semantic secondary heading with a display scale. Use it to introduce a major content group. */
 export function Heading({ className, variant = 'default', ...props }: HeadingProps) {
   return (
     <h2

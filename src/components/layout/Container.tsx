@@ -12,7 +12,7 @@ type ContainerProps = ComponentPropsWithoutRef<'div'> & {
   size?: keyof typeof containerClassNames;
 };
 
-/** Centers page content within a responsive, token-based maximum width. */
+/** Centers page content within a responsive maximum width. Use it to bound feature content. */
 export function Container({ className, size = 'content', ...props }: ContainerProps) {
   return (
     <div

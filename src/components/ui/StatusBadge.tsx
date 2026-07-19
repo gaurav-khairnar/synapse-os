@@ -15,7 +15,7 @@ type StatusBadgeProps = ComponentPropsWithoutRef<'span'> & {
   status?: keyof typeof statusClassNames;
 };
 
-/** Communicates a concise, non-interactive status with semantic color variants. */
+/** Communicates a concise non-interactive status. Use it when state should be readable without an action. */
 export function StatusBadge({
   className,
   status = 'neutral',

@@ -12,7 +12,7 @@ type SectionProps = ComponentPropsWithoutRef<'section'> & {
   spacing?: keyof typeof sectionClassNames;
 };
 
-/** Provides semantic section spacing without prescribing page content or layout. */
+/** Provides semantic section spacing. Use it to group a coherent page region without prescribing content. */
 export function Section({ className, spacing = 'default', ...props }: SectionProps) {
   return (
     <section

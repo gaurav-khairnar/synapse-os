@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 
 type TerminalTextProps = ComponentPropsWithoutRef<'p'>;
 
-/** Renders terminal-oriented text with the dedicated monospace font token. */
+/** Renders terminal-oriented text with the monospace font token. Use it for command and diagnostic output. */
 export function TerminalText({ className, ...props }: TerminalTextProps) {
   return (
     <p

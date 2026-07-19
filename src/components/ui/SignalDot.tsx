@@ -21,7 +21,7 @@ type SignalDotProps = {
   tone?: keyof typeof signalClassNames;
 };
 
-/** Represents a compact visual status signal, with optional accessible text. */
+/** Represents a compact status signal with optional accessible text. Use it beside concise state metadata. */
 export function SignalDot({
   className,
   label,

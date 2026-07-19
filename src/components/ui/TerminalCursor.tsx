@@ -4,7 +4,7 @@ type TerminalCursorProps = {
   className?: string;
 };
 
-/** Supplies a presentational terminal cursor that future motion layers may enhance. */
+/** Supplies a presentational terminal cursor. Use it in terminal text contexts that may later receive motion. */
 export function TerminalCursor({ className }: TerminalCursorProps) {
   return (
     <span

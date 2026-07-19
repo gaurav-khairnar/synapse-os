@@ -20,7 +20,7 @@ type ButtonProps = ComponentPropsWithoutRef<'button'> & {
   variant?: keyof typeof buttonVariantClassNames;
 };
 
-/** Provides an accessible native button with semantic visual variants. */
+/** Provides an accessible native button with semantic variants. Use it for actions that remain within the current context. */
 export function Button({
   className,
   size = 'md',

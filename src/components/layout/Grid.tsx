@@ -21,7 +21,7 @@ type GridProps = ComponentPropsWithoutRef<'div'> & {
   gap?: keyof typeof gapClassNames;
 };
 
-/** Creates a responsive content grid with explicit column and gap variants. */
+/** Creates a responsive content grid. Use it when child items need a consistent column layout. */
 export function Grid({ className, columns = 'two', gap = 'lg', ...props }: GridProps) {
   return (
     <div

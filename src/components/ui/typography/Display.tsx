@@ -13,7 +13,7 @@ type DisplayProps = ComponentPropsWithoutRef<'h1'> & {
   variant?: keyof typeof displayClassNames;
 };
 
-/** Renders the primary display-level heading for a content context. */
+/** Renders the primary display-level heading. Use it once for the main heading of a content context. */
 export function Display({ className, variant = 'hero', ...props }: DisplayProps) {
   return (
     <h1

@@ -16,7 +16,7 @@ type SpacerProps = {
   size?: keyof typeof spacerClassNames;
 };
 
-/** Inserts intentional, token-based vertical space between sibling elements. */
+/** Inserts intentional token-based vertical space. Use it only when a Stack cannot express the required gap. */
 export function Spacer({ className, size = 'md' }: SpacerProps) {
   return (
     <div

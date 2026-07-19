@@ -12,7 +12,7 @@ type BodyProps = ComponentPropsWithoutRef<'p'> & {
   variant?: keyof typeof bodyClassNames;
 };
 
-/** Renders readable paragraph content using the body type scale. */
+/** Renders readable paragraph content with the body type scale. Use it for primary prose. */
 export function Body({ className, variant = 'default', ...props }: BodyProps) {
   return (
     <p
