@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 
 export const siteConfig = {
   name: 'SYNAPSE OS',
-  description: 'SYNAPSE OS',
-  url: 'https://synapse-os.com',
+  description:
+    'Vishakha Sarode - Electronics & Telecommunication Engineering Student interested in Embedded Systems, IoT, and hardware design.',
   locale: 'en_US',
 } as const;
 
@@ -13,9 +13,20 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  metadataBase: new URL(siteConfig.url),
   robots: {
     index: true,
     follow: true,
+  },
+  openGraph: {
+    type: 'website',
+    locale: siteConfig.locale,
+    siteName: siteConfig.name,
+    title: 'Vishakha Sarode',
+    description: siteConfig.description,
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Vishakha Sarode',
+    description: siteConfig.description,
   },
 };

@@ -1,4 +1,4 @@
-export { Container, Divider, Grid, Section, Spacer, Stack } from './layout';
+export { Container, Divider, Footer, Grid, Section, Spacer, Stack } from './layout';
 export {
   Body,
   Button,
